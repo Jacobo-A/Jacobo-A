@@ -13,19 +13,9 @@
 
 ### About Me
 
-```python
-class Alejandro:
-    role = "AI & Systems Engineer"
-    background = "Computer Science & Telecommunications"
-    focus = [
-        "Agentic AI & RAG",
-        "Computer Vision & GPU Video Analytics",
-        "Backend & Data Systems",
-        "AI + Hardware & Edge Telemetry",
-    ]
-    daily_loop = "Turning video streams and messy data into observable pipelines"
-    rule_of_thumb = "If it runs in production, it gets tests, telemetry, and a clean container."
-```
+<div align="center">
+  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true" alt="About Me - Ubuntu Terminal" width="100%" />
+</div>
 
 ---
 
