@@ -90,14 +90,14 @@
 
   <!-- Centered hero content -->
   <!-- Eyebrow pill -->
-  <rect x="535" y="58" width="210" height="28" rx="14" fill="#0f172a" />
-  <text x="640" y="76.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">$ whoami  <tspan fill="#93c5fd">// Jacobo-A</tspan></text>
+  <rect x="485" y="58" width="310" height="28" rx="14" fill="#0f172a" />
+  <text x="640" y="76.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">$ whoami  <tspan fill="#93c5fd">// AI &amp; Systems Engineer</tspan></text>
 
   <!-- Main headline -->
   <text x="640" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#0f172a" letter-spacing="-1.1">Alejandro Flores Jacobo</text>
 
-  <!-- Upgraded non-repetitive tagline -->
-  <text x="640" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569">Building intelligent systems that bridge software, vision, and the physical world.</text>
+  <!-- Tagline -->
+  <text x="640" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569">Building systems that see, reason, and talk to real-world hardware.</text>
 
   <!-- 3 centered colored-dot pills -->
   <g transform="translate(385, 244)">

@@ -2,9 +2,7 @@
   <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/banner.svg?raw=true" alt="Alejandro Flores Jacobo Banner" width="100%" />
 </div>
 
-<p align="center">
-  <strong>AI &amp; Systems Engineer</strong> -- Building systems that see, reason, and talk to real-world hardware.
-</p>
+<br />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandro-flores-jacobo-855556238/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
