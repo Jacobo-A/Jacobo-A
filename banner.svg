@@ -89,9 +89,9 @@
   <rect x="0.5" y="0.5" width="1279" height="359" rx="15.5" fill="none" stroke="#cbd5e1" stroke-width="1" />
 
   <!-- Centered hero content -->
-  <!-- Role eyebrow pill (high contrast, no $ whoami clutter) -->
-  <rect x="522" y="54" width="236" height="30" rx="15" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
-  <text x="640" y="73.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" letter-spacing="0.4">AI &amp; Systems Engineer</text>
+  <!-- Ubuntu terminal-themed eyebrow pill -->
+  <rect x="473" y="54" width="334" height="30" rx="8" fill="#300a24" stroke="#5c2d50" stroke-width="1" />
+  <text x="640" y="73.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700"><tspan fill="#8ae234">$ whoami</tspan><tspan dx="6" fill="#ad7fa8">//</tspan><tspan dx="6" fill="#ffffff">AI &amp; Systems Engineer</tspan></text>
 
   <!-- Main headline -->
   <text x="640" y="148" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#0f172a" letter-spacing="-1.1">Alejandro Flores Jacobo</text>
