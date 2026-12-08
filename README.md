@@ -1,104 +1,103 @@
-
-<h1 align="center">
-Hi there, I'm Alejandro!
-	<a href="https://github.com/Jacobo-A" target="_self">
-		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-	</a>
-</h1>
-
 <div align="center">
-  <img  src="https://github.com/Jacobo-A/Jacobo-A/blob/main/Bg.png">
+  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/banner.svg?raw=true" alt="Alejandro Flores Jacobo Banner" width="100%" />
 </div>
 
+<p align="center">
+  <strong>AI &amp; Systems Engineer</strong> -- Building systems that see, reason, and talk to real-world hardware.
+</p>
 
-<img align="right" alt="GIF" height="200px" src="https://github.com/Jacobo-A/Jacobo-A/blob/main/57615b8c0092a66c1d4058b1692955cc.gif" style="margin-bottom: 20px;" />
-
-I'm a student in Computer Science and Telecommunications 🌐
-- 👨‍💻 Currently, I'm delving into the fascinating world of Internet of Things (IoT) and Cisco technologies.
-- 📊 I possess skills in data analysis, refining my ability to extract valuable information from datasets.
-- 📚 Throughout my academic journey, I've covered topics in programming, data analysis, and Networks and Telecommunications.
-- 💡 My passions include exploring news about new technologies.
-- ⚡ Future goal: Develop innovative solutions in my areas of interest to drive technological evolution.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-flores-jacobo-855556238/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jacobo-A)
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/alejandro-flores-jacobo-855556238/">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Jacobo-A">
+    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
+### About Me
 
-<table width="100%" >
+<table width="100%">
+  <tr>
+    <td width="72%" valign="middle">
 
- <tr>
-    <td width="60%">
-     
-## 🛠️ Skills
+```python
+class Alejandro:
+    role = "AI & Systems Engineer"
+    background = "Computer Science & Telecommunications"
+    focus = [
+        "Agentic AI & RAG",
+        "Computer Vision & GPU Video Analytics",
+        "Backend & Data Systems",
+        "AI + Hardware & Edge Telemetry",
+    ]
+    daily_loop = "Turning video streams and messy data into observable pipelines"
+    rule_of_thumb = "If it runs in production, it gets tests, telemetry, and a clean container."
+```
 
-<div align="center">
-
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width = 20px>  </picture> Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white)
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/CP_PS.gif?raw=true" width = 20px>  </picture> Data Analysis
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Numpy](https://img.shields.io/badge/Numpy-013243?style=flat-square&logo=Numpy&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=R&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=Mathworks&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=OpenCV&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=Anaconda&logoColor=white)
-
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width = 20px>  </picture> Software & Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white)
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Front_End.gif?raw=true" width = 20px>  </picture> Internet of Things
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=Raspberry-Pi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=flat-square&logo=ESP32&logoColor=white)
-![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=node-dot-js&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-00BFFF?style=flat-square&logo=MQTT&logoColor=white)
-![HiveMQ](https://img.shields.io/badge/HiveMQ-772953?style=flat-square&logo=HiveMQ&logoColor=white)
-
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/IDEs.gif?raw=true" width = 20px>  </picture> IDEs
-
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=Visual-Studio-Code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=Jupyter&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=PyCharm&logoColor=white)
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/OS.gif?raw=true" width = 20px>  </picture> Operating Systems
-
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=Windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=Fedora&logoColor=white)
-![Raspberry Pi OS](https://img.shields.io/badge/Raspberry_Pi_OS-A22846?style=flat-square&logo=Raspberry-Pi&logoColor=white)
-
-</div>
-
-     
-</td>
-    <td>
-  
-## 📄📜 Stats
-<p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Jacobo-A&theme=algolia&show_icons=true&bg_color=transparent&title_color=navy&text_color=black" />
- </br>
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jacobo-A"/>
- </br>
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacobo-A&exclude_repo=Portfolio,HomePal&langs_count=7&layout=compact&bg_color=transparent" />
-</p>
-
-
-     
-  </td>
- </tr>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/57615b8c0092a66c1d4058b1692955cc.gif?raw=true" alt="Coding Duck" width="210" />
+    </td>
+  </tr>
 </table>
 
 ---
+
+### What I Build
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Agentic AI &amp; RAG Systems</strong>
+      <br />
+      <p>Multi-step LLM orchestration, semantic RAG pipelines, MCP/A2A protocols, Agent Skills, evaluation harnesses, and OpenTelemetry observability.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Computer Vision &amp; Video Analytics</strong>
+      <br />
+      <p>GPU-accelerated inference pipelines using PyTorch, CUDA, OpenCV, and modern real-time object detection models.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend &amp; Data Engineering</strong>
+      <br />
+      <p>Resilient async APIs, data ingestion workflows, and relational modeling with FastAPI, SQLAlchemy, Pydantic, and PostgreSQL.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI + Hardware &amp; Edge</strong>
+      <br />
+      <p>Bridging intelligent models with embedded hardware, sensors, and telemetry over Raspberry Pi, ESP32, MQTT, and C/C++.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Core Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI, Agents & Protocols** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=LangChain&logoColor=white) ![Agno](https://img.shields.io/badge/Agno-FF4F1F?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square) ![A2A](https://img.shields.io/badge/A2A-1D4ED8?style=flat-square) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-0F766E?style=flat-square) ![DeepEval](https://img.shields.io/badge/DeepEval-5B21B6?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=OpenTelemetry&logoColor=white) |
+| **LLMs & AI Dev Tools** | ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=GoogleGemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=OpenAI&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square&logo=OpenAI&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-18181B?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=Ollama&logoColor=white) |
+| **Computer Vision & Video AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=NVIDIA&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=OpenCV&logoColor=white) ![RF-DETR](https://img.shields.io/badge/RF--DETR-6D28D9?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=FFmpeg&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=NumPy&logoColor=white) |
+| **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=SQLAlchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=Pydantic&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=Pytest&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white) |
+| **AI + Hardware & Edge** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=Raspberry-Pi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=Espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=EclipseMosquitto&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=Node-RED&logoColor=white) |
+| **Infrastructure & Linux** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=Linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=Fedora&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=AzureDevOps&logoColor=white) |
+
+---
+
+### GitHub Metrics
+
+<p align="center">
+  <img width="62%" src="https://streak-stats.demolab.com?user=Jacobo-A&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <em>Convincing GPUs, edge boards, and Docker containers to agree on the first try -- mostly.</em>
+</p>
