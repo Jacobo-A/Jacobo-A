@@ -15,10 +15,6 @@
 
 ### About Me
 
-<table width="100%">
-<tr>
-<td width="78%" valign="middle">
-
 ```python
 class Alejandro:
     role = "AI & Systems Engineer"
@@ -29,22 +25,9 @@ class Alejandro:
         "Backend & Data Systems",
         "AI + Hardware & Edge Telemetry",
     ]
-    daily_loop = (
-        "Turning video streams and messy data "
-        "into observable pipelines"
-    )
-    rule_of_thumb = (
-        "If it runs in production, it gets "
-        "tests, telemetry, and a clean container."
-    )
+    daily_loop = "Turning video streams and messy data into observable pipelines"
+    rule_of_thumb = "If it runs in production, it gets tests, telemetry, and a clean container."
 ```
-
-</td>
-<td width="22%" align="center" valign="middle">
-<img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/duck.gif?raw=true" alt="Coding Duck" width="135" />
-</td>
-</tr>
-</table>
 
 ---
 
