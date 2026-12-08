@@ -1,98 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Alejandro Flores Jacobo - AI Systems, Computer Vision, AI + Hardware">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Alejandro Flores Jacobo - Agents + RAG, Computer Vision, AI + Hardware">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="55%" stop-color="#f1f5f9" />
-      <stop offset="100%" stop-color="#f8fafc" />
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
     </linearGradient>
 
-    <radialGradient id="glow-blue" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="glow-teal" cx="84%" cy="76%" r="44%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0" />
-    </radialGradient>
-
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#94a3b8" opacity="0.32" />
-    </pattern>
-
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563eb" />
       <stop offset="50%" stop-color="#0d9488" />
-      <stop offset="100%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#d97706" />
     </linearGradient>
+
+    <radialGradient id="wash-left" cx="8%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="wash-right" cx="92%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="wash-amber" cx="76%" cy="88%" r="32%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dot-bg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#94a3b8" opacity="0.24" />
+    </pattern>
+
+    <clipPath id="clip-banner">
+      <rect x="0" y="0" width="1280" height="360" rx="16" />
+    </clipPath>
   </defs>
 
-  <!-- Canvas -->
-  <rect x="0" y="0" width="1280" height="360" rx="16" fill="url(#bg-grad)" />
-  <rect x="0" y="0" width="1280" height="360" rx="16" fill="url(#dot-grid)" />
-  <rect x="0" y="0" width="1280" height="360" rx="16" fill="url(#glow-blue)" />
-  <rect x="0" y="0" width="1280" height="360" rx="16" fill="url(#glow-teal)" />
+  <g clip-path="url(#clip-banner)">
+    <!-- Clean light canvas -->
+    <rect x="0" y="0" width="1280" height="360" fill="url(#bg-light)" />
+    <rect x="0" y="0" width="1280" height="360" fill="url(#dot-bg)" />
+    <rect x="0" y="0" width="1280" height="360" fill="url(#wash-left)" />
+    <rect x="0" y="0" width="1280" height="360" fill="url(#wash-right)" />
+    <rect x="0" y="0" width="1280" height="360" fill="url(#wash-amber)" />
+
+    <!-- Top gradient accent bar -->
+    <rect x="0" y="0" width="1280" height="4" fill="url(#top-bar)" />
+
+    <!-- Left symmetrical minimalist node constellation -->
+    <g>
+      <path d="M 38 38 L 38 54 M 38 38 L 54 38" stroke="#94a3b8" stroke-width="1.2" opacity="0.45" fill="none" />
+      <path d="M 38 322 L 38 306 M 38 322 L 54 322" stroke="#94a3b8" stroke-width="1.2" opacity="0.45" fill="none" />
+
+      <g stroke="#64748b" stroke-width="1.2" opacity="0.28">
+        <line x1="94" y1="126" x2="176" y2="152" />
+        <line x1="176" y1="152" x2="146" y2="230" />
+        <line x1="94" y1="126" x2="82" y2="212" />
+        <line x1="82" y1="212" x2="146" y2="230" />
+        <line x1="176" y1="152" x2="218" y2="196" />
+      </g>
+
+      <circle cx="94" cy="126" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+      <circle cx="176" cy="152" r="5.5" fill="#ffffff" stroke="#0d9488" stroke-width="2" />
+      <circle cx="82" cy="212" r="4.5" fill="#ffffff" stroke="#d97706" stroke-width="2" />
+      <circle cx="146" cy="230" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+      <circle cx="218" cy="196" r="4" fill="#ffffff" stroke="#0d9488" stroke-width="2" />
+    </g>
+
+    <!-- Right symmetrical minimalist vision & hardware geometry -->
+    <g>
+      <path d="M 1242 38 L 1242 54 M 1242 38 L 1226 38" stroke="#94a3b8" stroke-width="1.2" opacity="0.45" fill="none" />
+      <path d="M 1242 322 L 1242 306 M 1242 322 L 1226 322" stroke="#94a3b8" stroke-width="1.2" opacity="0.45" fill="none" />
+
+      <circle cx="1142" cy="180" r="68" fill="none" stroke="#0d9488" stroke-width="1.1" stroke-dasharray="5 5" opacity="0.28" />
+      <circle cx="1142" cy="180" r="42" fill="#ffffff" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.1" opacity="0.32" />
+      <circle cx="1142" cy="180" r="6" fill="#ffffff" stroke="#d97706" stroke-width="2" />
+
+      <g stroke="#2563eb" stroke-width="1.5" fill="none" opacity="0.40" stroke-linecap="round">
+        <path d="M 1094 142 L 1094 132 L 1104 132" />
+        <path d="M 1190 142 L 1190 132 L 1180 132" />
+        <path d="M 1094 218 L 1094 228 L 1104 228" />
+        <path d="M 1190 218 L 1190 228 L 1180 228" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
   <rect x="0.5" y="0.5" width="1279" height="359" rx="15.5" fill="none" stroke="#cbd5e1" stroke-width="1" />
 
-  <!-- Subtle top accent bar -->
-  <rect x="72" y="48" width="64" height="3" rx="1.5" fill="url(#accent-line)" />
+  <!-- Centered hero content -->
+  <!-- Eyebrow pill -->
+  <rect x="535" y="58" width="210" height="28" rx="14" fill="#0f172a" />
+  <text x="640" y="76.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">$ whoami  <tspan fill="#93c5fd">// Jacobo-A</tspan></text>
 
-  <!-- Eyebrow tag -->
-  <g transform="translate(72, 68)">
-    <rect x="0" y="0" width="174" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <text x="14" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#2563eb" font-weight="600">$ whoami  //  MX</text>
-  </g>
+  <!-- Main headline -->
+  <text x="640" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#0f172a" letter-spacing="-1.1">Alejandro Flores Jacobo</text>
 
-  <!-- Name headline -->
-  <text x="72" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#0f172a" letter-spacing="-0.8">Alejandro Flores Jacobo</text>
+  <!-- Upgraded non-repetitive tagline -->
+  <text x="640" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569">Building intelligent systems that bridge software, vision, and the physical world.</text>
 
-  <!-- Subtitle -->
-  <text x="74" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#475569" letter-spacing="0.3">AI Systems  ·  Computer Vision  ·  AI + Hardware</text>
+  <!-- 3 centered colored-dot pills -->
+  <g transform="translate(385, 244)">
+    <rect x="0" y="0" width="146" height="36" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <circle cx="20" cy="18" r="4.5" fill="#2563eb" />
+    <text x="34" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500" fill="#0f172a">Agents + RAG</text>
 
-  <!-- Capability chips -->
-  <g transform="translate(72, 242)">
-    <rect x="0" y="0" width="176" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <circle cx="18" cy="17" r="4" fill="#2563eb" />
-    <text x="32" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#1e293b">Agentic AI &amp; RAG</text>
+    <rect x="162" y="0" width="174" height="36" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <circle cx="182" cy="18" r="4.5" fill="#0d9488" />
+    <text x="196" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500" fill="#0f172a">Computer Vision</text>
 
-    <rect x="190" y="0" width="154" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <circle cx="208" cy="17" r="4" fill="#0d9488" />
-    <text x="222" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#1e293b">PyTorch / CUDA</text>
-
-    <rect x="358" y="0" width="166" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <circle cx="376" cy="17" r="4" fill="#7c3aed" />
-    <text x="390" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#1e293b">Edge &amp; Embedded</text>
-  </g>
-
-  <!-- Right terminal / telemetry card -->
-  <g transform="translate(836, 54)">
-    <rect x="0" y="0" width="372" height="252" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <!-- Titlebar -->
-    <line x1="0" y1="36" x2="372" y2="36" stroke="#e2e8f0" stroke-width="1" />
-    <circle cx="20" cy="18" r="4.5" fill="#cbd5e1" />
-    <circle cx="36" cy="18" r="4.5" fill="#cbd5e1" />
-    <circle cx="52" cy="18" r="4.5" fill="#cbd5e1" />
-    <text x="72" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748b">system.telemetry</text>
-
-    <!-- Telemetry rows -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-      <text x="20" y="70" fill="#64748b">pipeline.status</text>
-      <text x="192" y="70" fill="#15803d" font-weight="600">ONLINE</text>
-
-      <text x="20" y="102" fill="#64748b">vision.runtime</text>
-      <text x="192" y="102" fill="#2563eb">CUDA / FP16</text>
-
-      <text x="20" y="134" fill="#64748b">agents.trace</text>
-      <text x="192" y="134" fill="#1e293b">OpenTelemetry</text>
-
-      <text x="20" y="166" fill="#64748b">edge.bridge</text>
-      <text x="192" y="166" fill="#0f766e">MQTT -&gt; FastAPI</text>
-
-      <text x="20" y="198" fill="#64748b">container.health</text>
-      <text x="192" y="198" fill="#1e293b">0 warnings</text>
-
-      <text x="20" y="230" fill="#64748b">duck.mode</text>
-      <text x="192" y="230" fill="#b45309" font-weight="600">enabled</text>
-    </g>
+    <rect x="352" y="0" width="158" height="36" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <circle cx="372" cy="18" r="4.5" fill="#d97706" />
+    <text x="386" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500" fill="#0f172a">AI + Hardware</text>
   </g>
 </svg>

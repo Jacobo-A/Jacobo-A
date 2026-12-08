@@ -7,12 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alejandro-flores-jacobo-855556238/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Jacobo-A">
-    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/alejandro-flores-jacobo-855556238/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Jacobo-A"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -20,8 +16,8 @@
 ### About Me
 
 <table width="100%">
-  <tr>
-    <td width="72%" valign="middle">
+<tr>
+<td width="72%" valign="middle">
 
 ```python
 class Alejandro:
@@ -37,11 +33,11 @@ class Alejandro:
     rule_of_thumb = "If it runs in production, it gets tests, telemetry, and a clean container."
 ```
 
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/57615b8c0092a66c1d4058b1692955cc.gif?raw=true" alt="Coding Duck" width="210" />
-    </td>
-  </tr>
+</td>
+<td width="28%" align="center" valign="middle">
+<img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/duck.gif?raw=true" alt="Coding Duck" width="210" />
+</td>
+</tr>
 </table>
 
 ---
@@ -81,11 +77,12 @@ class Alejandro:
 
 | Domain | Technologies |
 | :--- | :--- |
-| **AI, Agents & Protocols** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=LangChain&logoColor=white) ![Agno](https://img.shields.io/badge/Agno-FF4F1F?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square) ![A2A](https://img.shields.io/badge/A2A-1D4ED8?style=flat-square) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-0F766E?style=flat-square) ![DeepEval](https://img.shields.io/badge/DeepEval-5B21B6?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=OpenTelemetry&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=OpenJDK&logoColor=white) |
+| **AI, Agents & Protocols** | ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=LangChain&logoColor=white) ![Agno](https://img.shields.io/badge/Agno-FF4F1F?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square) ![A2A](https://img.shields.io/badge/A2A-1D4ED8?style=flat-square) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-0F766E?style=flat-square) ![DeepEval](https://img.shields.io/badge/DeepEval-5B21B6?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=OpenTelemetry&logoColor=white) |
 | **LLMs & AI Dev Tools** | ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=GoogleGemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=OpenAI&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square&logo=OpenAI&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-18181B?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=Ollama&logoColor=white) |
 | **Computer Vision & Video AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=NVIDIA&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=OpenCV&logoColor=white) ![RF-DETR](https://img.shields.io/badge/RF--DETR-6D28D9?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=FFmpeg&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=NumPy&logoColor=white) |
 | **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=SQLAlchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=Pydantic&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=Pytest&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white) |
-| **AI + Hardware & Edge** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=Raspberry-Pi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=Espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=EclipseMosquitto&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=Node-RED&logoColor=white) |
+| **Hardware & Edge** | ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=Raspberry-Pi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=Espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=EclipseMosquitto&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=Node-RED&logoColor=white) |
 | **Infrastructure & Linux** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=Linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=Fedora&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=AzureDevOps&logoColor=white) |
 
 ---
