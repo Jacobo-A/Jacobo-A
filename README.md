@@ -14,7 +14,7 @@
 ### About Me
 
 <div align="center">
-  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true" alt="About Me - Ubuntu Terminal" width="100%" />
+  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true&amp;v=2" alt="About Me - Ubuntu Terminal" width="100%" />
 </div>
 
 ---
