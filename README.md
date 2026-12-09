@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Jacobo-A/Jacobo-A/main/banner.svg?v=4" alt="Alejandro Flores Jacobo - AI &amp; Systems Engineer: Building systems that see, reason, and talk to real-world hardware (Agents + RAG, Computer Vision, AI + Hardware)" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jacobo-A/Jacobo-A/main/banner.svg?v=5" alt="Alejandro Flores Jacobo - AI &amp; Systems Engineer: Building systems that see, reason, and talk to real-world hardware (Agents + RAG, Computer Vision, AI + Hardware)" width="100%" />
 </div>
 
 <br />
