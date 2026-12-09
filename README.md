@@ -14,7 +14,7 @@
 ### About Me
 
 <div align="center">
-  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true&amp;v=2" alt="About Me - Ubuntu Terminal" width="100%" />
+  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true&amp;v=3" alt="About Me - Ubuntu Terminal" width="100%" />
 </div>
 
 ---
@@ -24,26 +24,26 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong>Agentic AI &amp; RAG Systems</strong>
+      <strong>Agentic AI &amp; Protocols</strong>
       <br />
-      <p>Multi-step LLM orchestration, semantic RAG pipelines, MCP/A2A protocols, Agent Skills, evaluation harnesses, and OpenTelemetry observability.</p>
+      <p>Production multi-agent workflows, hybrid RAG over technical documents, MCP/A2A tool ecosystems, and automated evaluation with trace observability.</p>
     </td>
     <td width="50%" valign="top">
       <strong>Computer Vision &amp; Video Analytics</strong>
       <br />
-      <p>GPU-accelerated inference pipelines using PyTorch, CUDA, OpenCV, and modern real-time object detection models.</p>
+      <p>Real-time GPU inference pipelines for object detection, frame ingestion, rule-based event alerting, and verifiable visual evidence.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Backend &amp; Data Engineering</strong>
       <br />
-      <p>Resilient async APIs, data ingestion workflows, and relational modeling with FastAPI, SQLAlchemy, Pydantic, and PostgreSQL.</p>
+      <p>High-throughput async APIs, relational data modeling, schema migrations, and resilient background workers built for reliability.</p>
     </td>
     <td width="50%" valign="top">
       <strong>AI + Hardware &amp; Edge</strong>
       <br />
-      <p>Bridging intelligent models with embedded hardware, sensors, and telemetry over Raspberry Pi, ESP32, MQTT, and C/C++.</p>
+      <p>Connecting intelligent models with embedded devices, sensors, and edge nodes via lightweight messaging and low-level firmware.</p>
     </td>
   </tr>
 </table>

@@ -39,11 +39,11 @@
     <text x="64" y="136"><tspan fill="#729fcf">role</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#8ae234">"AI &amp; Systems Engineer"</tspan></text>
     <text x="64" y="162"><tspan fill="#729fcf">background</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#8ae234">"Computer Science &amp; Telecommunications"</tspan></text>
 
-    <text x="64" y="188"><tspan fill="#729fcf">focus</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#ffffff">[</tspan></text>
-    <text x="96" y="214"><tspan fill="#8ae234">"Agentic AI &amp; RAG"</tspan><tspan fill="#ffffff">,</tspan><tspan dx="10" fill="#8ae234">"Computer Vision &amp; GPU Video Analytics"</tspan><tspan fill="#ffffff">,</tspan></text>
-    <text x="96" y="240"><tspan fill="#8ae234">"Backend &amp; Data Systems"</tspan><tspan fill="#ffffff">,</tspan><tspan dx="10" fill="#8ae234">"AI + Hardware &amp; Edge Telemetry"</tspan></text>
+    <text x="64" y="188"><tspan fill="#729fcf">mindset</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#ffffff">[</tspan></text>
+    <text x="96" y="214"><tspan fill="#8ae234">"Architecture first, benchmarks over guesswork"</tspan><tspan fill="#ffffff">,</tspan></text>
+    <text x="96" y="240"><tspan fill="#8ae234">"End-to-end ownership: from raw signal to production API"</tspan></text>
     <text x="64" y="266"><tspan fill="#ffffff">]</tspan></text>
 
-    <text x="64" y="294"><tspan fill="#729fcf">rule_of_thumb</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#8ae234">"If it runs in production, it gets tests, telemetry, and a clean container."</tspan></text>
+    <text x="64" y="294"><tspan fill="#729fcf">rule_of_thumb</tspan><tspan dx="8" fill="#ad7fa8">=</tspan><tspan dx="8" fill="#8ae234">"If it ships to production, it gets tests, telemetry, and a clean container."</tspan></text>
   </g>
 </svg>
