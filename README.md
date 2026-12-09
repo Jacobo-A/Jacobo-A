@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/banner.svg?raw=true" alt="Alejandro Flores Jacobo Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jacobo-A/Jacobo-A/main/banner.svg?v=4" alt="Alejandro Flores Jacobo - AI &amp; Systems Engineer: Building systems that see, reason, and talk to real-world hardware (Agents + RAG, Computer Vision, AI + Hardware)" width="100%" />
 </div>
 
 <br />
@@ -14,8 +14,20 @@
 ### About Me
 
 <div align="center">
-  <img src="https://github.com/Jacobo-A/Jacobo-A/blob/main/about_me.svg?raw=true&amp;v=3" alt="About Me - Ubuntu Terminal" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jacobo-A/Jacobo-A/main/about_me.svg?v=4" alt="About Me: AI &amp; Systems Engineer | Computer Science &amp; Telecommunications | Architecture first, benchmarks over guesswork; end-to-end ownership from raw signal to production API" width="100%" />
 </div>
+
+<details>
+<summary>Plain-text summary (ATS &amp; accessibility)</summary>
+
+- **Name:** Alejandro Flores Jacobo (`Jacobo-A`)
+- **Role:** AI & Systems Engineer -- Building systems that see, reason, and talk to real-world hardware.
+- **Background:** Computer Science & Telecommunications
+- **Focus Areas:** Agents + RAG, Computer Vision & Video Analytics, Backend & Data Engineering, AI + Hardware & Edge
+- **Engineering Mindset:** Architecture first, benchmarks over guesswork. End-to-end ownership from raw signal to production API.
+- **Rule of Thumb:** If it ships to production, it gets tests, telemetry, and a clean container.
+
+</details>
 
 ---
 
